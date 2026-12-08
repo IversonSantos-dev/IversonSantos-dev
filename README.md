@@ -36,7 +36,7 @@ No meu GitHub, você encontrará projetos autorais, experimentos técnicos e apl
 ## Projetos em destaque
 
 ### [Mimos Ateliê](https://github.com/IversonSantos-dev/mimos_atelie)
-Plataforma moderna para vitrine digital, personalização sob medida e gestão de catálogo de alta joalheria sacra e artigos devocionais.Possui uma demonstração disponível em [https://mimosatelie.netlify.app](https://mimosatelie.netlify.app).
+Plataforma moderna para vitrine digital, personalização sob medida e gestão de catálogo de alta joalheria sacra e artigos devocionais. Possui uma demonstração disponível em [https://mimosatelie.netlify.app](https://mimosatelie.netlify.app).
 
 ### [Casamento Em Ordem](https://github.com/IversonSantos-dev/CasamentoemOrdem-README)
 Aplicação criada com TypeScript para apoiar a organização de preparativos de casamento. Possui uma demonstração disponível em [casamentoemordem.com.br](https://casamentoemordem.com.br/).
@@ -80,12 +80,12 @@ Aplicação em TypeScript para gerenciamento e acompanhamento de orçamento de b
 ## Estatísticas do GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=IversonSantos-dev&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Iverson Santos" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IversonSantos-dev&layout=compact&theme=radical&langs_count=8" alt="Principais linguagens de Iverson Santos" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IversonSantos-dev&theme=radical" alt="Estatísticas do GitHub de Iverson Santos" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IversonSantos-dev&theme=radical" alt="Repositórios por linguagem" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IversonSantos-dev&theme=react-dark&hide_border=true" alt="Gráfico de atividade no GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IversonSantos-dev&theme=radical" alt="Detalhes do perfil no GitHub" />
 </div>
 
 ## Como trabalho
